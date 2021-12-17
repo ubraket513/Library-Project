@@ -38,8 +38,9 @@ while True:
     elif mode_select == 3:
         # Borrow Ratio
         book_ratio = m3.ratiotest(Book)
-        for line in book_ratio:
-            print(line[0]+" | Ratio: "+str(line[1])+"%")
+        max_ratio = m3.maxfinder(book_ratio)
+        print("Book with highest ratio is: " +
+              max_ratio[0]+" with a ratio of "+str(max_ratio[1]))
     elif mode_select == 4:
         # Sorted List of books (replace 'pass' with corresponding functions)
         book_ratio = m3.ratiotest(Book)

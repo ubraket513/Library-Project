@@ -49,3 +49,13 @@ def ratiotest(Book):
     for k in range(len(book)):
         bookratio.append([book[k], rates[k]])
     return bookratio
+
+
+def maxfinder(bookratio):
+    maxval = bookratio[0][1]
+    maxName = ""
+    for i in range(len(bookratio)):
+        if bookratio[i][1] > maxval:
+            maxval = bookratio[i][1]
+            maxName = bookratio[i][0]
+    return [maxName, maxval]
