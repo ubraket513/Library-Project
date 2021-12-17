@@ -77,7 +77,7 @@ The column denoted by _Amount of Fines with respect to Time Interval_ shows how 
 
 ## mode1.py
 
-The mode1.py checks if the inputted user could borrow a specific book on particular days. The file will check three conditions:
+The mode1.py checks if the inputted user could borrow a specific book on particular days. First, the user will input the student name, start borrowing date, number of borrowing days, and book name. Then, the file will check three conditions:
 
 <ol>
 <li>The amount of the user's pending fine.</li>
