@@ -36,7 +36,9 @@ while True:
                           book_name, Book, Student)
     elif mode_select == 2:
         # Popular books
-        print(m2.getPopularBooks(Book))
+        popularBookList = m2.getPopularBooks(Book)
+        for data in popularBookList:
+            print("Book Name: "+str(data[0])+" | Borrowed Days: "+str(data[1]))
     elif mode_select == 3:
         # Borrow Ratio
         book_ratio = m3.ratiotest(Book)
