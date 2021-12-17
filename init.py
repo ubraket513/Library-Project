@@ -1,3 +1,5 @@
+# Collaborators : Dohyoung Ko, Kunjoong(Charlie) Kim, Jonghyun Choi, Yoojun Kim
+
 # Construct a dataframe by reading through the booklist
 def read():
     # [Book Name, Total Copies, Restriction, Borrow Time]

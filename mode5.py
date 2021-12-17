@@ -1,3 +1,5 @@
+# Collaborators : Dohyoung Ko, Kunjoong(Charlie) Kim, Jonghyun Choi, Yoojun Kim
+
 def getPendingFines(day, Student):
     # Pending Fines
     fineList = []

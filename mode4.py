@@ -1,3 +1,5 @@
+# Collaborators : Dohyoung Ko, Kunjoong(Charlie) Kim, Jonghyun Choi, Yoojun Kim
+
 def sortlist(ratio_comparison):
     order = len(ratio_comparison)
     for i in range(order):
