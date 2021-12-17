@@ -75,6 +75,11 @@ Next, the Student database is constructed in the following format:
 For each line in _librarylog.txt_ except for the book addition operation, is formatted into this form, which describes brief information about a student's borrow and return data.
 The column denoted by _Amount of Fines with respect to Time Interval_ shows how a student's fine has changed with respect to the time. For example, [[1, 0], [158, 5], [160, 2]] indicates that Bob did not have any fine before Day 158. As he returned the book 'Intro to assembly' late, he has a fine of 5 since the Day 158. Then, his fine is reduced to 2 since he paid fine of 3 by Day 160.
 
+## mode1.py
+
+There mode1.py checks the readers
+Charlie is babo
+
 ## mode2.py
 
 This mode2.py file provides answers to the second prompt: finding the most popular books based on the number of days borrowed by all users of the library.
@@ -133,3 +138,5 @@ Based on selection sort, we made program to compare each element and replace big
 Nested loop was used to execute complicated process of comparing and sorting second column of the 2D-list.
 
 ## mode5.py
+
+This mode5.py file has functions that address the pending fines at a selected date. It iterates through all student borrow/return data from the Student database and add current amount of fine to the list where the name and fine is given in pairs. As the code transverses through the list, the fine will be added to the list. Then, the _getFineByIndex_ function finds the fine accumulated before the given date. The code eventually prints out the list of [person's name, his/her amount of fine].

@@ -198,9 +198,12 @@ def checkAvailable(student_name, start_date, num_of_days, book_name, Book, Stude
     # 3. if hasBook is True, there is a book for a user to borrow
     hasBook = checkAvailableDates(check, start_date, num_of_days)
 
-    if not hasFine and hasBook:
+    if not hasFine:
         if yesBook:
-            print("You can borrow")
+            if hasBook:
+                print("You can borrow")
+            else:
+                print("You cannot borrow")
         else:
             print("You cannot borrow")
     else:
