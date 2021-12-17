@@ -16,8 +16,6 @@ Book = init.read()
 Student = []
 init.update(Book, Student)
 
-for line in Student:
-    print(line)
 
 while True:
     mode_select = int(input(welcome_msg))
