@@ -75,7 +75,7 @@ def checkNumberBooks(Bookdata):
                 check[j][1] = check[j-1][1]
             i += 1
         j += 1
-    # calculate number of books after borrowing
+    # calculate number of books after other people borrowing
     for z in range(0, len(borrowTime)):
         check = borrow(check, borrowTime, z)
     return check
@@ -131,6 +131,7 @@ def dayList(singleStudentLst):
         whenBorrow = singleStudentLst[i][2]
         borrow.append(whenBorrow)
     borrow.sort()
+
     smallestBorrowDay = borrow[0]
 
     for i in range(smallestBorrowDay, largestBorrowDay + 1):
@@ -156,11 +157,17 @@ def canBorrow(borrowDayList):
 
 
 def checkIfBorrow(borrowDayList):
-    lastNumber = len(borrowDayList)-1
-    finalNumber = borrowDayList[lastNumber][1]
+
     isPossible = True
-    if finalNumber >= 3:
-        isPossible = False
+
+    if len(borrowDayList) == 0:
+        isPossible = True
+    else:
+        lastNumber = len(borrowDayList)-1
+        finalNumber = borrowDayList[lastNumber][1]
+        isPossible = True
+        if finalNumber >= 3:
+            isPossible = False
     return isPossible
 
 
@@ -169,7 +176,8 @@ def checkIfBorrow(borrowDayList):
 
 def checkStudentBooks(Student, student_name):
     singleStudent(Student, student_name, singleStudentLst)
-    dayList(singleStudentLst)
+    if len(singleStudentLst) != 0:
+        dayList(singleStudentLst)
     canBorrow(borrowDayList)
     return checkIfBorrow(borrowDayList)
 
@@ -180,14 +188,17 @@ def checkAvailable(student_name, start_date, num_of_days, book_name, Book, Stude
     # 1. Check if the user has a pending fine -> if hasFine is True, user has a pending fine.
     hasFine = checkFine(Student, student_name, start_date)
 
+    # 2. Check if the user has borrowed over 3 books -> if True -> True: didn't borrow 3 books, False: did borrow over 3 books
+    yesBook = checkStudentBooks(Student, student_name)
+
     # Check if the requested days are available
     data = findBookRow(Book, book_name)
     check = checkNumberBooks(data)
+
     # 3. if hasBook is True, there is a book for a user to borrow
     hasBook = checkAvailableDates(check, start_date, num_of_days)
 
-    # 2. Check if the user has borrowed over 3 books
-    yesBook = checkStudentBooks(Student, student_name)
+    print("User has a fine: "+str(hasFine)+"| User has borrowed over 3 books: "+str(yesBook)+"| There is a book: "+str(hasBook))
 
     if not hasFine and hasBook:
         if yesBook:

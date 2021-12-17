@@ -29,16 +29,16 @@ while True:
     if mode_select == 1:
         # Borrow Availability
         name = input("Student Name: ").strip()
-        start_date = int(input("Starting date: "))
-        num_of_date = int(input("Number of days: "))
         book_name = input("Name of the book: ").strip()
+        start_date = int(input("Starting date: "))
+        num_of_date = int(input("Number of days (Type 0 to check if he/she can borrow at that day): "))
         m1.checkAvailable(name, start_date, num_of_date,
                           book_name, Book, Student)
     elif mode_select == 2:
         # Popular books
-        popularBookList = m2.getPopularBooks(Book)
+        popularBookList = m2.selection(m2.getPopularBooks(Book), False)
         for data in popularBookList:
-            print("Book Name: "+str(data[0])+" | Borrowed Days: "+str(data[1]))
+            print(str(data[0])+" | "+str(data[1])+" days")
     elif mode_select == 3:
         # Borrow Ratio
         book_ratio = m3.ratiotest(Book)

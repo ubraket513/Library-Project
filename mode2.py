@@ -21,5 +21,21 @@ def getMaxBorrowed(borrowList):
     return maxBook
 
 
-def sortList(borrowList):
-    pass
+def selection(array, isIncreasing):
+    for i in range(0, len(array)-1):
+        Index = i
+        if isIncreasing:
+            # Index with minimum
+            for j in range(i, len(array)):
+                if array[Index][1] > array[j][1]:
+                    Index = j
+        else:
+            # Index with maximum
+            for j in range(i, len(array)):
+                if array[Index][1] < array[j][1]:
+                    Index = j
+        # Swapping
+        temp = array[i]
+        array[i] = array[Index]
+        array[Index] = temp
+    return array
