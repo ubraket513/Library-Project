@@ -77,65 +77,39 @@ The column denoted by _Amount of Fines with respect to Time Interval_ shows how 
 
 ## mode1.py
 
-There mode1.py checks the readers
-Charlie is babo
+The mode1.py checks if the inputted user could borrow a specific book on particular days. The file will check three conditions:
+
+<ol>
+<li>The amount of the user's pending fine.</li>
+<li>The number of books that the user has borrowed before.</li>
+<li>The number of books in the library on certain days.</li>
+</ol>
+If there is no pending fine, the user hasn't borrowed up to 3 books, and copies exist in the library on certain days, the code will print "You can borrow". Otherwise, it will print "You cannot borrow".
 
 ## mode2.py
 
-This mode2.py file provides answers to the second prompt: finding the most popular books based on the number of days borrowed by all users of the library.
-First, the code will generate a list of all books and its total borrow days sorted in an descending order. Then, it will return the name of the most popular book.
+This mode2.py file provides answers to the second prompt: finding the most popular books based on the number of days borrowed by all users of the library. First, the code will generate a list of all books and their total borrow days sorted in descending order. Then, it will return the name of the most popular book.
 
 ## mode3.py
 
-This mode3.py is designed to determine the borrow ratio of the book. In order to do so, we collected data from files and extracted them in form of 2D-list.
-From files, we extracted title of book and putted in list 'booktitle'
-
-Then, our plan was to determine ratio. In order to do so, it was vital to determine the amount of book. Since some books were added, we had to consider that changes as well. Hence, we tried to seperate values.
-
-We separated values by rented days and total available days(considered amount of books as well)
-So the equation to find availability was (end of log - first day)×total amount of copy.
-
-The end of log was 200. When copies were only one, we considered total availability as (200-1)×1 = 199.
-When changes were added, however, we had to manipulate the equation. Let's say that there were 2 books at the beginning. Then, another book with same title was added in day 45. For such case, we made equation to adjust.
-
+This mode3.py is designed to determine the borrowing ratio of the book. To do so, we collected data from files and extracted them in form of a 2D list. From files, we extracted the title of the book and put in list 'book title'
+Then, we planned to determine the ratio. It was vital to find the number of books. As some books were added on certain days, we had to consider those changes as well. Hence, we tried to separate values.
+We separated values by rented days and total available days(considered amount of books as well). Hence, the equation to find availability was (end of log - first day)×total amount of copy.
+The end of the log was 200. When copies were only one, we considered total availability as (200-1)×1 = 199. When changes were applied, however, we had to manipulate the equation. Let's say that there were 2 books at the beginning. Then, another book with the same title was added on day 45. For such a case, we made an equation to adjust.
 total availability = (day added - first day)×original amount + (end of log - date added)×changed amount
-
-Let's say there was one book at beginning, but another book with same title was added in day 45.
-Then total availability would be (45-1)×1+(200-45)×2
-
-We made separate list named 'total availability' to put all datas in seperate list. The next step was to find the total amount of use.
-When we get data, it is intepreted in on column like this: [3, 5],[4, 8], or [2, 16], which is in form of [a, b]
-When it's in form of that, we tried to find total amount of time borrowed.
-'a' represents borrowed date, and 'b' represents returning date.
-
-In one column, our goal is to determine total amount of time, calculating each element under one book.
-Borrowed time would be b-a. In order to calculate total time for rent, we used for loops to go for every possible times per borrow.
-When it comes to example, it would be like this.
-
-[5-3]+[8-4]+[16-2] = 3+4+14 = 21
-Hence, total time for rent is 21.
-
-Again, we collected these datas to seperate list 'borrowed'.
-Then we made list ratio. I made another separate list 'ratio'
-With for loop, we repeated process of finding borrowed/total availability.
-
-With in for loop, we made function for book ratio.
-for i in range(len(borrowed)):
-d = (borrowed[i]/total availability[i])
-ratiotest.append(d)
-
-With that, we got list containing ratios.
-Then we made 2D list that would save book title in first column and ratio in second column.
-
-After that, with using for loop, we compared ratio(second column of 2D-list) and determined max value, as well as book title with that ratio.
-Through that, the title of book with highest ratio and specific value will be printed.
+Let's consider that there was one book at the beginning, but another book with the same title was added on day 45. Then total availability would be (45-1)×1+(200-45)×2
+We made a separate list named 'total availability' to put all data in an individual list. The next step was to find the total amount of use. When we get data, it is saved on a column like this: [3, 5],[4, 8], or [2, 16], which is in form of [a, b]. Through such a method, we tried to find the total amount of time borrowed. 'a' represents the borrowed date, and 'b' represents returning date.
+In one column, our goal is to determine the total amount of time, calculating each element under one book. Borrowed time would be b-a. To calculate the total time for rent, we used for loops to go for every possible time per borrow. When it comes to an example, it would be like this.
+[5-3]+[8-4]+[16-2] = 3+4+14 = 21 Hence, total time for rent is 21.
+Again, we collected these data to a separate list 'borrowed'. Then we made a list ratio. I made another separate list 'ratio' With for loop, we repeated the process of finding borrowed/total availability.
+With in for loop, we made function for book ratio. for i in range(len(borrowed)): d = (borrowed[i]/total availability[i]) ratiotest.append(d)
+With that, we got a list containing ratios. Then we made a 2D list that would save the book title in the first column and ratio in the second column.
+After that, by using for loop, we compared ratio(second column of 2D-list) and determined max value, as well as book title with that ratio. Through that, the title of a book with the highest ratio and specific value will be printed.
 
 ## mode4.py
 
-With 2D list shaped in mode3, mode4 will sort them in descending order, comparing numbers of ratio.
-Ratio was in second column, so our goal was to compare with second column only.
-Based on selection sort, we made program to compare each element and replace bigger element in order.
-Nested loop was used to execute complicated process of comparing and sorting second column of the 2D-list.
+With a 2D list shaped in mode3, mode4 will sort them in descending order, comparing numbers of ratio. The value we wanted was in the second column. Hence, we designed a program to sort by the second column in descending order.
+Based on what we learned in class, we used the algorithm of selection sort. We designated the initial value and made a program to replace the position whenever a bigger element appeared. We used a nested loop to execute the complicated process of comparing and sorting the second column of the 2D list.
 
 ## mode5.py
 
