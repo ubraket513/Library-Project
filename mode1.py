@@ -59,7 +59,10 @@ def checkNumberBooks(Bookdata):
     # [days,number of books]
     for number in numberRange:
         count = numberRange.count(number)
-        check.append([number, count])
+        check.append([number, 0])
+
+    print("initial check", check)
+
     changeDate = []
     for item in Bookdata[1]:
         changeDate.append(item)
@@ -190,15 +193,16 @@ def checkAvailable(student_name, start_date, num_of_days, book_name, Book, Stude
 
     # 2. Check if the user has borrowed over 3 books -> if True -> True: didn't borrow 3 books, False: did borrow over 3 books
     yesBook = checkStudentBooks(Student, student_name)
+    print("single", singleStudentLst)
 
     # Check if the requested days are available
     data = findBookRow(Book, book_name)
     check = checkNumberBooks(data)
+    print("data ", data)
+    print("check", check)
 
     # 3. if hasBook is True, there is a book for a user to borrow
     hasBook = checkAvailableDates(check, start_date, num_of_days)
-
-    print("User has a fine: "+str(hasFine)+"| User has borrowed over 3 books: "+str(yesBook)+"| There is a book: "+str(hasBook))
 
     if not hasFine and hasBook:
         if yesBook:

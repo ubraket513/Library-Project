@@ -14,7 +14,7 @@ def getPopularBooks(Book):
 def getMaxBorrowed(borrowList):
     maxTime = -1
     maxBook = ""
-    for item in range(borrowList):
+    for item in borrowList:
         if item[1] > maxTime:
             maxTime = item[1]
             maxBook = item[0]

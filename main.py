@@ -1,3 +1,5 @@
+# Collaborators : Dohyoung Ko, Kunjoong(Charlie) Kim, Jonghyun Choi, Yoojun Kim
+
 # Import Modules
 import init as init
 import mode1 as m1
@@ -14,15 +16,8 @@ Book = init.read()
 Student = []
 init.update(Book, Student)
 
-"""
-for line in Book:
-    print(line)
-
-print("===================================================================================================================")
-
 for line in Student:
     print(line)
-"""
 
 while True:
     mode_select = int(input(welcome_msg))
@@ -31,7 +26,8 @@ while True:
         name = input("Student Name: ").strip()
         book_name = input("Name of the book: ").strip()
         start_date = int(input("Starting date: "))
-        num_of_date = int(input("Number of days (Type 0 to check if he/she can borrow at that day): "))
+        num_of_date = int(
+            input("Number of days (Type 0 to check if he/she can borrow at that day): "))
         m1.checkAvailable(name, start_date, num_of_date,
                           book_name, Book, Student)
     elif mode_select == 2:
@@ -39,6 +35,8 @@ while True:
         popularBookList = m2.selection(m2.getPopularBooks(Book), False)
         for data in popularBookList:
             print(str(data[0])+" | "+str(data[1])+" days")
+        print("====================================")
+        print("Most popular book is "+str(m2.getMaxBorrowed(popularBookList)))
     elif mode_select == 3:
         # Borrow Ratio
         book_ratio = m3.ratiotest(Book)
