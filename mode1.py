@@ -54,7 +54,6 @@ def checkNumberBooks(Bookdata):
     numberRange = list(range(1, largest+1))
     # [days,number of books]
     for number in numberRange:
-        count = numberRange.count(number)
         check.append([number, 0])
 
     changeDate = []
@@ -85,20 +84,29 @@ def checkNumberBooks(Bookdata):
 def checkAvailableDates(check, start_date, num_of_days):
     end_date = int(start_date + num_of_days)
     isValid = True
-    for j in range(0, len(check)):
+    
+    
+    for j in range(start_date-1, end_date):
         day = []
         numberBook = []
         days = check[j][0]
         numberBooks = check[j][1]
         day.append(days)
         numberBook.append(numberBooks)
-        for testDate in range(start_date, end_date+1):
-            for item in day:
-                if item == testDate:
-                    index1 = int(day.index(item))
-                    if numberBook[index1] == 0:
-                        isValid = False
-                        break
+    
+        if isValid == False:
+            break
+        elif numberBooks != 0:
+            isValid = True
+            break
+        else:
+            for testDate in range(start_date, end_date+1):
+                for item in day:
+                    if item == testDate:
+                        index1 = int(day.index(item))
+                        if numberBook[index1] == 0:
+                            isValid = False
+                            break
     return isValid
 
 ################################### Check student books ################
@@ -194,10 +202,21 @@ def checkAvailable(student_name, start_date, num_of_days, book_name, Book, Stude
     # Check if the requested days are available
     data = findBookRow(Book, book_name)
     check = checkNumberBooks(data)
+    
+    #restriction
+    restr = data[2]
+    if restr == True:
+        if num_of_days > 7:
+            yesBook = False
+    else:
+        if num_of_days > 28:
+            yesBook = False
+    
 
     # 3. if hasBook is True, there is a book for a user to borrow
     hasBook = checkAvailableDates(check, start_date, num_of_days)
 
+    
     if not hasFine:
         if yesBook:
             if hasBook:

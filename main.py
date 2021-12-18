@@ -33,19 +33,20 @@ while True:
         for data in popularBookList:
             print(str(data[0])+" | "+str(data[1])+" days")
         print("====================================")
-        print("Most popular book is "+str(m2.getMaxBorrowed(popularBookList)))
+        print("The book which was borrowed the most number of days is " +
+              str(m2.getMaxBorrowed(popularBookList)))
     elif mode_select == 3:
         # Borrow Ratio
         book_ratio = m3.ratiotest(Book)
         max_ratio = m3.maxfinder(book_ratio)
-        print("Book with highest ratio is: " +
-              max_ratio[0]+" with a ratio of "+str(max_ratio[1]))
+        print("The book with the highest usage ratio is " +
+              max_ratio[0]+" with usage percentage "+str(max_ratio[1]))
     elif mode_select == 4:
         # Sorted List of books (replace 'pass' with corresponding functions)
         book_ratio = m3.ratiotest(Book)
         book_sorted = m4.sortlist(book_ratio)
         for line in book_sorted:
-            print(line[0]+" | Ratio: "+str(line[1])+"%")
+            print(line[0]+" | Usage Ratio: "+str(line[1])+"%")
     elif mode_select == 5:
         # Pending Fines
         uin = input("On which day? Type F for the day at the end of the log: ")
