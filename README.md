@@ -83,8 +83,9 @@ The mode1.py checks if the inputted user could borrow a specific book on particu
 <li>The amount of the user's pending fine.</li>
 <li>The number of books that the user has borrowed before.</li>
 <li>The number of books in the library on certain days.</li>
+<li>The number of borrowing days and the book's borrowing restriction</li>
 </ol>
-If there is no pending fine, the user hasn't borrowed up to 3 books, and copies exist in the library on certain days, the code will print "You can borrow". Otherwise, it will print "You cannot borrow".
+If there is no pending fine, the user hasn't borrowed up to 3 books, copies exist in the library on certain days, and the number of borrowing days does not exceed that of the book's borrowing restriction conditions(either 7 or 28 days), the code will print "You can borrow". Otherwise, it will print "You cannot borrow".
 
 ## mode2.py
 
