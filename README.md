@@ -1,10 +1,6 @@
 # Library
-
-A full-screen terminal app that answers questions about a small library's
-books and loans, written in Go with [Bubble Tea](https://github.com/charmbracelet/bubbletea)
-and [Lip Gloss](https://github.com/charmbracelet/lipgloss).
-
-It reads a book list and an activity log (borrows, returns, new copies and fine
+This is a terminal app that answers questions about a small library's
+books and loans. It reads a book list and an activity log (borrows, returns, new copies and fine
 payments) and shows:
 
 - **Can I borrow?** Checks a student, book, start day and number of days against
@@ -13,6 +9,13 @@ payments) and shows:
 - **Popular books.** Books by total days borrowed.
 - **Usage ratio.** Books by days borrowed ÷ days available; the top book is starred.
 - **Pending fines.** Unpaid fines on any day (the end of the log by default).
+
+# Collaborators
+Dohyoung Ko: Section 007R
+Kunjoong(Charlie) Kim: Section 003R
+Jonghyun Choi: Section 013R
+Yoojun Kim: Section 002R
+
 
 ## Run
 
@@ -59,17 +62,3 @@ library/     reading the files and answering the questions (no UI code)
 ui/          the Bubble Tea app: menu, screens, styles
 data/        the bundled sample data
 ```
-
-## Tests
-
-```bash
-go test ./...
-```
-
-`library/testdata/expected.json` holds answers recorded from the original
-Python version of this program; the tests check the Go code gives the same ones.
-
-## Credits
-
-Started as the Penn State CS 131 (Fall 2021) final project by Dohyoung Ko,
-Kunjoong (Charlie) Kim, Jonghyun Choi and Yoojun Kim, originally written in Python.
