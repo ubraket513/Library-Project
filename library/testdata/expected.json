@@ -1,0 +1,5094 @@
+{
+ "last_day": 200,
+ "books": [
+  {
+   "name": "Intro to python",
+   "restricted": true,
+   "copies": [
+    [
+     1,
+     2
+    ],
+    [
+     45,
+     3
+    ]
+   ],
+   "loans": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     11,
+     17
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     13,
+     19
+    ],
+    [
+     18,
+     22
+    ],
+    [
+     21,
+     22
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     26,
+     30
+    ],
+    [
+     31,
+     33
+    ],
+    [
+     34,
+     41
+    ],
+    [
+     34,
+     36
+    ],
+    [
+     40,
+     44
+    ],
+    [
+     44,
+     48
+    ],
+    [
+     47,
+     50
+    ],
+    [
+     50,
+     54
+    ],
+    [
+     53,
+     55
+    ],
+    [
+     53,
+     54
+    ],
+    [
+     55,
+     58
+    ],
+    [
+     56,
+     61
+    ],
+    [
+     59,
+     61
+    ],
+    [
+     62,
+     66
+    ],
+    [
+     62,
+     69
+    ],
+    [
+     64,
+     68
+    ],
+    [
+     67,
+     71
+    ],
+    [
+     72,
+     78
+    ],
+    [
+     72,
+     73
+    ],
+    [
+     74,
+     80
+    ],
+    [
+     78,
+     81
+    ],
+    [
+     81,
+     84
+    ],
+    [
+     83,
+     89
+    ],
+    [
+     83,
+     86
+    ],
+    [
+     85,
+     90
+    ],
+    [
+     89,
+     95
+    ],
+    [
+     92,
+     93
+    ],
+    [
+     95,
+     97
+    ],
+    [
+     98,
+     104
+    ],
+    [
+     98,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Eye of the world",
+   "restricted": false,
+   "copies": [
+    [
+     1,
+     3
+    ]
+   ],
+   "loans": [
+    [
+     1,
+     10
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     31
+    ],
+    [
+     11,
+     29
+    ],
+    [
+     13,
+     36
+    ],
+    [
+     33,
+     44
+    ],
+    [
+     34,
+     42
+    ],
+    [
+     37,
+     42
+    ],
+    [
+     44,
+     67
+    ],
+    [
+     45,
+     47
+    ],
+    [
+     47,
+     59
+    ],
+    [
+     51,
+     72
+    ],
+    [
+     64,
+     89
+    ],
+    [
+     68,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     80,
+     88
+    ],
+    [
+     82,
+     102
+    ],
+    [
+     93,
+     95
+    ],
+    [
+     93,
+     115
+    ],
+    [
+     96,
+     121
+    ]
+   ]
+  },
+  {
+   "name": "Goblet of fire",
+   "restricted": false,
+   "copies": [
+    [
+     1,
+     2
+    ]
+   ],
+   "loans": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     19,
+     28
+    ],
+    [
+     21,
+     31
+    ],
+    [
+     30,
+     38
+    ],
+    [
+     32,
+     40
+    ],
+    [
+     39,
+     42
+    ],
+    [
+     43,
+     51
+    ],
+    [
+     43,
+     52
+    ],
+    [
+     55,
+     69
+    ],
+    [
+     56,
+     66
+    ],
+    [
+     70,
+     81
+    ],
+    [
+     74,
+     89
+    ],
+    [
+     84,
+     97
+    ],
+    [
+     91,
+     94
+    ],
+    [
+     96,
+     97
+    ],
+    [
+     98,
+     106
+    ]
+   ]
+  },
+  {
+   "name": "Intro to c",
+   "restricted": true,
+   "copies": [
+    [
+     1,
+     3
+    ],
+    [
+     75,
+     4
+    ]
+   ],
+   "loans": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     11,
+     17
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     15,
+     19
+    ],
+    [
+     15,
+     18
+    ],
+    [
+     22,
+     24
+    ],
+    [
+     22,
+     26
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     28,
+     30
+    ],
+    [
+     29,
+     36
+    ],
+    [
+     32,
+     35
+    ],
+    [
+     33,
+     36
+    ],
+    [
+     38,
+     44
+    ],
+    [
+     38,
+     39
+    ],
+    [
+     40,
+     41
+    ],
+    [
+     41,
+     44
+    ],
+    [
+     46,
+     53
+    ],
+    [
+     48,
+     53
+    ],
+    [
+     49,
+     53
+    ],
+    [
+     56,
+     60
+    ],
+    [
+     58,
+     59
+    ],
+    [
+     58,
+     60
+    ],
+    [
+     62,
+     68
+    ],
+    [
+     65,
+     70
+    ],
+    [
+     65,
+     71
+    ],
+    [
+     71,
+     73
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     75,
+     79
+    ],
+    [
+     75,
+     81
+    ],
+    [
+     80,
+     86
+    ],
+    [
+     83,
+     85
+    ],
+    [
+     84,
+     86
+    ],
+    [
+     87,
+     89
+    ],
+    [
+     88,
+     93
+    ],
+    [
+     90,
+     97
+    ],
+    [
+     91,
+     98
+    ],
+    [
+     94,
+     98
+    ],
+    [
+     95,
+     96
+    ],
+    [
+     99,
+     105
+    ],
+    [
+     99,
+     103
+    ],
+    [
+     100,
+     103
+    ],
+    [
+     101,
+     102
+    ],
+    [
+     104,
+     107
+    ],
+    [
+     105,
+     111
+    ],
+    [
+     108,
+     112
+    ],
+    [
+     108,
+     112
+    ],
+    [
+     109,
+     115
+    ],
+    [
+     115,
+     119
+    ],
+    [
+     117,
+     119
+    ],
+    [
+     117,
+     120
+    ],
+    [
+     120,
+     121
+    ],
+    [
+     122,
+     129
+    ],
+    [
+     123,
+     126
+    ],
+    [
+     123,
+     127
+    ],
+    [
+     125,
+     130
+    ],
+    [
+     129,
+     136
+    ],
+    [
+     130,
+     136
+    ],
+    [
+     131,
+     136
+    ],
+    [
+     134,
+     140
+    ],
+    [
+     137,
+     141
+    ],
+    [
+     139,
+     145
+    ],
+    [
+     139,
+     140
+    ],
+    [
+     142,
+     144
+    ],
+    [
+     143,
+     145
+    ],
+    [
+     145,
+     151
+    ],
+    [
+     147,
+     151
+    ],
+    [
+     148,
+     151
+    ],
+    [
+     150,
+     154
+    ],
+    [
+     152,
+     155
+    ],
+    [
+     153,
+     160
+    ],
+    [
+     155,
+     157
+    ],
+    [
+     158,
+     163
+    ],
+    [
+     159,
+     163
+    ],
+    [
+     160,
+     162
+    ],
+    [
+     163,
+     165
+    ],
+    [
+     165,
+     170
+    ],
+    [
+     166,
+     169
+    ],
+    [
+     167,
+     170
+    ],
+    [
+     167,
+     168
+    ],
+    [
+     170,
+     176
+    ],
+    [
+     172,
+     174
+    ],
+    [
+     173,
+     175
+    ],
+    [
+     174,
+     181
+    ],
+    [
+     177,
+     181
+    ],
+    [
+     179,
+     184
+    ],
+    [
+     180,
+     181
+    ],
+    [
+     182,
+     183
+    ],
+    [
+     182,
+     187
+    ],
+    [
+     182,
+     184
+    ],
+    [
+     186,
+     191
+    ],
+    [
+     187,
+     192
+    ],
+    [
+     187,
+     192
+    ],
+    [
+     191,
+     194
+    ],
+    [
+     194,
+     200
+    ],
+    [
+     195,
+     200
+    ],
+    [
+     196,
+     198
+    ],
+    [
+     197,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Lord of chaos",
+   "restricted": false,
+   "copies": [
+    [
+     1,
+     2
+    ]
+   ],
+   "loans": [
+    [
+     1,
+     14
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     26
+    ],
+    [
+     15,
+     31
+    ],
+    [
+     29,
+     30
+    ],
+    [
+     31,
+     48
+    ],
+    [
+     32,
+     40
+    ],
+    [
+     41,
+     53
+    ],
+    [
+     53,
+     68
+    ],
+    [
+     54,
+     73
+    ],
+    [
+     72,
+     79
+    ],
+    [
+     76,
+     96
+    ],
+    [
+     82,
+     98
+    ],
+    [
+     99,
+     110
+    ],
+    [
+     101,
+     104
+    ],
+    [
+     106,
+     123
+    ],
+    [
+     111,
+     115
+    ],
+    [
+     117,
+     131
+    ],
+    [
+     125,
+     135
+    ],
+    [
+     136,
+     147
+    ],
+    [
+     139,
+     146
+    ],
+    [
+     150,
+     167
+    ],
+    [
+     150,
+     159
+    ],
+    [
+     161,
+     164
+    ],
+    [
+     169,
+     185
+    ],
+    [
+     170,
+     178
+    ],
+    [
+     181,
+     200
+    ],
+    [
+     189,
+     196
+    ],
+    [
+     199,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Dragon reborn",
+   "restricted": false,
+   "copies": [
+    [
+     1,
+     1
+    ]
+   ],
+   "loans": [
+    [
+     166,
+     199
+    ]
+   ]
+  },
+  {
+   "name": "Intro to java",
+   "restricted": true,
+   "copies": [
+    [
+     1,
+     1
+    ]
+   ],
+   "loans": [
+    [
+     2,
+     7
+    ],
+    [
+     15,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "Intro to assembly",
+   "restricted": true,
+   "copies": [
+    [
+     1,
+     1
+    ]
+   ],
+   "loans": [
+    [
+     2,
+     7
+    ],
+    [
+     139,
+     148
+    ],
+    [
+     150,
+     158
+    ]
+   ]
+  },
+  {
+   "name": "Intro to csharp",
+   "restricted": true,
+   "copies": [
+    [
+     1,
+     1
+    ]
+   ],
+   "loans": [
+    [
+     2,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Cooking 101",
+   "restricted": false,
+   "copies": [
+    [
+     30,
+     1
+    ]
+   ],
+   "loans": [
+    [
+     50,
+     55
+    ],
+    [
+     56,
+     71
+    ],
+    [
+     74,
+     80
+    ],
+    [
+     81,
+     101
+    ]
+   ]
+  }
+ ],
+ "loans": [
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 1,
+   "due": 2,
+   "returned": 2,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 1,
+   "due": 2,
+   "returned": 2,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 1,
+   "due": 7,
+   "returned": 7,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 1,
+   "due": 10,
+   "returned": 10,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 1,
+   "due": 9,
+   "returned": 9,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Lauren",
+   "book": "Eye of the world",
+   "start": 1,
+   "due": 4,
+   "returned": 4,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Eye of the world",
+   "start": 1,
+   "due": 6,
+   "returned": 6,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 1,
+   "due": 4,
+   "returned": 4,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 1,
+   "due": 8,
+   "returned": 8,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 1,
+   "due": 8,
+   "returned": 8,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 1,
+   "due": 14,
+   "returned": 14,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 1,
+   "due": 4,
+   "returned": 4,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Yonke",
+   "book": "Intro to java",
+   "start": 2,
+   "due": 7,
+   "returned": 7,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Yonke",
+   "book": "Intro to assembly",
+   "start": 2,
+   "due": 7,
+   "returned": 7,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Yonke",
+   "book": "Intro to csharp",
+   "start": 2,
+   "due": 7,
+   "returned": 7,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 3,
+   "due": 7,
+   "returned": 7,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Lauren",
+   "book": "Eye of the world",
+   "start": 5,
+   "due": 8,
+   "returned": 8,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 7,
+   "due": 14,
+   "returned": 14,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Eye of the world",
+   "start": 7,
+   "due": 31,
+   "returned": 31,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     31,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 7,
+   "due": 14,
+   "returned": 14,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 7,
+   "due": 26,
+   "returned": 26,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     26,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 10,
+   "due": 16,
+   "returned": 16,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 11,
+   "due": 17,
+   "returned": 17,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     17,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 11,
+   "due": 29,
+   "returned": 29,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     29,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 11,
+   "due": 12,
+   "returned": 12,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 11,
+   "due": 17,
+   "returned": 17,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     17,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 12,
+   "due": 14,
+   "returned": 14,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Lauren",
+   "book": "Eye of the world",
+   "start": 13,
+   "due": 36,
+   "returned": 36,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 13,
+   "due": 19,
+   "returned": 19,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     19,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 15,
+   "due": 19,
+   "returned": 19,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     19,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 15,
+   "due": 18,
+   "returned": 18,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     18,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Piotr",
+   "book": "Intro to java",
+   "start": 15,
+   "due": 22,
+   "returned": 23,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     23,
+     5
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 15,
+   "due": 31,
+   "returned": 31,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     31,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 18,
+   "due": 22,
+   "returned": 22,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     22,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 19,
+   "due": 28,
+   "returned": 28,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     28,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 21,
+   "due": 31,
+   "returned": 31,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     31,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 21,
+   "due": 22,
+   "returned": 22,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     22,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 22,
+   "due": 24,
+   "returned": 24,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     24,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 22,
+   "due": 26,
+   "returned": 26,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     26,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 22,
+   "due": 28,
+   "returned": 28,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     28,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 25,
+   "due": 30,
+   "returned": 30,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 26,
+   "due": 30,
+   "returned": 30,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 28,
+   "due": 30,
+   "returned": 30,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 29,
+   "due": 36,
+   "returned": 36,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 29,
+   "due": 30,
+   "returned": 30,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 30,
+   "due": 38,
+   "returned": 38,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     38,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 31,
+   "due": 33,
+   "returned": 33,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     33,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 31,
+   "due": 48,
+   "returned": 48,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     48,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 32,
+   "due": 40,
+   "returned": 40,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 32,
+   "due": 35,
+   "returned": 35,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     35,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 32,
+   "due": 40,
+   "returned": 40,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Eye of the world",
+   "start": 33,
+   "due": 44,
+   "returned": 44,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     44,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 33,
+   "due": 36,
+   "returned": 36,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 34,
+   "due": 42,
+   "returned": 42,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     42,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 34,
+   "due": 41,
+   "returned": 41,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     41,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 34,
+   "due": 36,
+   "returned": 36,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Lauren",
+   "book": "Eye of the world",
+   "start": 37,
+   "due": 42,
+   "returned": 42,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     42,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 38,
+   "due": 44,
+   "returned": 44,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     44,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 38,
+   "due": 39,
+   "returned": 39,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     39,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 39,
+   "due": 42,
+   "returned": 42,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     42,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 40,
+   "due": 44,
+   "returned": 44,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     44,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 40,
+   "due": 41,
+   "returned": 41,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     41,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 41,
+   "due": 44,
+   "returned": 44,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     44,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 41,
+   "due": 53,
+   "returned": 53,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     53,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 43,
+   "due": 51,
+   "returned": 51,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     51,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 43,
+   "due": 52,
+   "returned": 52,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     52,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Lauren",
+   "book": "Eye of the world",
+   "start": 44,
+   "due": 67,
+   "returned": 67,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     67,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 44,
+   "due": 48,
+   "returned": 48,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     48,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 45,
+   "due": 47,
+   "returned": 47,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     47,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 46,
+   "due": 53,
+   "returned": 53,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     53,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Eye of the world",
+   "start": 47,
+   "due": 59,
+   "returned": 59,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     59,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 47,
+   "due": 50,
+   "returned": 50,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 48,
+   "due": 53,
+   "returned": 53,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     53,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 49,
+   "due": 53,
+   "returned": 53,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     53,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 50,
+   "due": 54,
+   "returned": 54,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     54,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Cooking 101",
+   "start": 50,
+   "due": 55,
+   "returned": 55,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     55,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 51,
+   "due": 72,
+   "returned": 72,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 53,
+   "due": 55,
+   "returned": 55,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     55,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 53,
+   "due": 54,
+   "returned": 54,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     54,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 53,
+   "due": 68,
+   "returned": 68,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 54,
+   "due": 73,
+   "returned": 73,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     73,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 55,
+   "due": 58,
+   "returned": 58,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     58,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 55,
+   "due": 69,
+   "returned": 69,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     69,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Cooking 101",
+   "start": 56,
+   "due": 71,
+   "returned": 71,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     71,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 56,
+   "due": 66,
+   "returned": 66,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     66,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 56,
+   "due": 60,
+   "returned": 60,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     60,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 56,
+   "due": 61,
+   "returned": 61,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     61,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 58,
+   "due": 59,
+   "returned": 59,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     59,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 58,
+   "due": 60,
+   "returned": 60,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     60,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 59,
+   "due": 61,
+   "returned": 61,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     61,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 62,
+   "due": 66,
+   "returned": 66,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     66,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 62,
+   "due": 68,
+   "returned": 68,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 62,
+   "due": 69,
+   "returned": 69,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     69,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Eye of the world",
+   "start": 64,
+   "due": 89,
+   "returned": 89,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     89,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 64,
+   "due": 68,
+   "returned": 68,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 65,
+   "due": 70,
+   "returned": 70,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     70,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 65,
+   "due": 71,
+   "returned": 71,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     71,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 67,
+   "due": 71,
+   "returned": 71,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     71,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Lauren",
+   "book": "Eye of the world",
+   "start": 68,
+   "due": 77,
+   "returned": 77,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     77,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 70,
+   "due": 81,
+   "returned": 81,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     81,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 71,
+   "due": 73,
+   "returned": 73,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     73,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 72,
+   "due": 78,
+   "returned": 78,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     78,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 72,
+   "due": 73,
+   "returned": 73,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     73,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 72,
+   "due": 79,
+   "returned": 79,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     79,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 73,
+   "due": 79,
+   "returned": 79,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     79,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 73,
+   "due": 79,
+   "returned": 79,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     79,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Cooking 101",
+   "start": 74,
+   "due": 80,
+   "returned": 80,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     80,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 74,
+   "due": 89,
+   "returned": 89,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     89,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 74,
+   "due": 80,
+   "returned": 80,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     80,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 75,
+   "due": 79,
+   "returned": 79,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     79,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 75,
+   "due": 81,
+   "returned": 81,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     81,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 76,
+   "due": 96,
+   "returned": 96,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     96,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 78,
+   "due": 81,
+   "returned": 81,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     81,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 80,
+   "due": 86,
+   "returned": 86,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     86,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 80,
+   "due": 88,
+   "returned": 88,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     88,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 81,
+   "due": 84,
+   "returned": 84,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     84,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Cooking 101",
+   "start": 81,
+   "due": 101,
+   "returned": 101,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     101,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Lauren",
+   "book": "Eye of the world",
+   "start": 82,
+   "due": 102,
+   "returned": 102,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     102,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 82,
+   "due": 98,
+   "returned": 98,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     98,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 83,
+   "due": 89,
+   "returned": 89,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     89,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 83,
+   "due": 86,
+   "returned": 86,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     86,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 83,
+   "due": 85,
+   "returned": 85,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     85,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 84,
+   "due": 97,
+   "returned": 97,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     97,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 84,
+   "due": 86,
+   "returned": 86,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     86,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 85,
+   "due": 90,
+   "returned": 90,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     90,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 87,
+   "due": 89,
+   "returned": 89,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     89,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 88,
+   "due": 93,
+   "returned": 93,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     93,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 89,
+   "due": 95,
+   "returned": 95,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     95,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 90,
+   "due": 97,
+   "returned": 97,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     97,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 91,
+   "due": 98,
+   "returned": 98,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     98,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 91,
+   "due": 94,
+   "returned": 94,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     94,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 92,
+   "due": 93,
+   "returned": 93,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     93,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Eye of the world",
+   "start": 93,
+   "due": 95,
+   "returned": 95,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     95,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Eye of the world",
+   "start": 93,
+   "due": 115,
+   "returned": 115,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     115,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 94,
+   "due": 98,
+   "returned": 98,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     98,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 95,
+   "due": 96,
+   "returned": 96,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     96,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Intro to python",
+   "start": 95,
+   "due": 97,
+   "returned": 97,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     97,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Eye of the world",
+   "start": 96,
+   "due": 121,
+   "returned": 121,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     121,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jennifer",
+   "book": "Goblet of fire",
+   "start": 96,
+   "due": 97,
+   "returned": 97,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     97,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Greg",
+   "book": "Intro to python",
+   "start": 98,
+   "due": 104,
+   "returned": 104,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     104,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Goblet of fire",
+   "start": 98,
+   "due": 106,
+   "returned": 106,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     106,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 98,
+   "due": 100,
+   "returned": 100,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     100,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 99,
+   "due": 105,
+   "returned": 105,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     105,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 99,
+   "due": 103,
+   "returned": 103,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     103,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 99,
+   "due": 110,
+   "returned": 110,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     110,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 100,
+   "due": 103,
+   "returned": 103,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     103,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 101,
+   "due": 102,
+   "returned": 102,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     102,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 101,
+   "due": 104,
+   "returned": 104,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     104,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 104,
+   "due": 107,
+   "returned": 107,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     107,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 105,
+   "due": 111,
+   "returned": 111,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     111,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 106,
+   "due": 123,
+   "returned": 123,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     123,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 108,
+   "due": 112,
+   "returned": 112,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     112,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 108,
+   "due": 112,
+   "returned": 112,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     112,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 109,
+   "due": 115,
+   "returned": 115,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     115,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 111,
+   "due": 115,
+   "returned": 115,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     115,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 115,
+   "due": 119,
+   "returned": 119,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     119,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 117,
+   "due": 119,
+   "returned": 119,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     119,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 117,
+   "due": 120,
+   "returned": 120,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     120,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 117,
+   "due": 131,
+   "returned": 131,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     131,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 120,
+   "due": 121,
+   "returned": 121,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     121,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 122,
+   "due": 129,
+   "returned": 129,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     129,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 123,
+   "due": 126,
+   "returned": 126,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     126,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 123,
+   "due": 127,
+   "returned": 127,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     127,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 125,
+   "due": 130,
+   "returned": 130,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     130,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 125,
+   "due": 135,
+   "returned": 135,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     135,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 129,
+   "due": 136,
+   "returned": 136,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     136,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 130,
+   "due": 136,
+   "returned": 136,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     136,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 131,
+   "due": 136,
+   "returned": 136,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     136,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 134,
+   "due": 140,
+   "returned": 140,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     140,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 136,
+   "due": 147,
+   "returned": 147,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     147,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 137,
+   "due": 141,
+   "returned": 141,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     141,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 139,
+   "due": 145,
+   "returned": 145,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     145,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 139,
+   "due": 146,
+   "returned": 146,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     146,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 139,
+   "due": 140,
+   "returned": 140,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     140,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kendra",
+   "book": "Intro to assembly",
+   "start": 139,
+   "due": 146,
+   "returned": 148,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     148,
+     10
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 142,
+   "due": 144,
+   "returned": 144,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     144,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 143,
+   "due": 145,
+   "returned": 145,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     145,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 145,
+   "due": 151,
+   "returned": 151,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     151,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 147,
+   "due": 151,
+   "returned": 151,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     151,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 148,
+   "due": 151,
+   "returned": 151,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     151,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 150,
+   "due": 154,
+   "returned": 154,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     154,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 150,
+   "due": 167,
+   "returned": 167,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     167,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Bob",
+   "book": "Intro to assembly",
+   "start": 150,
+   "due": 157,
+   "returned": 158,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     158,
+     5
+    ],
+    [
+     160,
+     2
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 150,
+   "due": 159,
+   "returned": 159,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     159,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 152,
+   "due": 155,
+   "returned": 155,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     155,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 153,
+   "due": 160,
+   "returned": 160,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     160,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 155,
+   "due": 157,
+   "returned": 157,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     157,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 158,
+   "due": 163,
+   "returned": 163,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     163,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 159,
+   "due": 163,
+   "returned": 163,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     163,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 160,
+   "due": 162,
+   "returned": 162,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     162,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 161,
+   "due": 164,
+   "returned": 164,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     164,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 163,
+   "due": 165,
+   "returned": 165,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     165,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 165,
+   "due": 170,
+   "returned": 170,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     170,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 166,
+   "due": 169,
+   "returned": 169,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     169,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Billy",
+   "book": "Dragon reborn",
+   "start": 166,
+   "due": 194,
+   "returned": 199,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     199,
+     5
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 167,
+   "due": 170,
+   "returned": 170,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     170,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 167,
+   "due": 168,
+   "returned": 168,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     168,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 169,
+   "due": 185,
+   "returned": 185,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     185,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 170,
+   "due": 178,
+   "returned": 178,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     178,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 170,
+   "due": 176,
+   "returned": 176,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     176,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 172,
+   "due": 174,
+   "returned": 174,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     174,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 173,
+   "due": 175,
+   "returned": 175,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     175,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 174,
+   "due": 181,
+   "returned": 181,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     181,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 177,
+   "due": 181,
+   "returned": 181,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     181,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 179,
+   "due": 184,
+   "returned": 184,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 180,
+   "due": 181,
+   "returned": 181,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     181,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Manish",
+   "book": "Lord of chaos",
+   "start": 181,
+   "due": 200,
+   "returned": 200,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 182,
+   "due": 183,
+   "returned": 183,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     183,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 182,
+   "due": 187,
+   "returned": 187,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     187,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 182,
+   "due": 184,
+   "returned": 184,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 186,
+   "due": 191,
+   "returned": 191,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     191,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 187,
+   "due": 192,
+   "returned": 192,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     192,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 187,
+   "due": 192,
+   "returned": 192,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     192,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 189,
+   "due": 196,
+   "returned": 196,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     196,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 191,
+   "due": 194,
+   "returned": 194,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     194,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Kartik",
+   "book": "Intro to c",
+   "start": 194,
+   "due": 201,
+   "returned": 200,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Amanda",
+   "book": "Intro to c",
+   "start": 195,
+   "due": 201,
+   "returned": 200,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Jerome",
+   "book": "Intro to c",
+   "start": 196,
+   "due": 198,
+   "returned": 198,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     198,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Alyssa",
+   "book": "Intro to c",
+   "start": 197,
+   "due": 201,
+   "returned": 200,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "student": "Mary",
+   "book": "Lord of chaos",
+   "start": 199,
+   "due": 216,
+   "returned": 200,
+   "fines": [
+    [
+     1,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "name": "Intro to c",
+   "days": 399
+  },
+  {
+   "name": "Lord of chaos",
+   "days": 323
+  },
+  {
+   "name": "Eye of the world",
+   "days": 284
+  },
+  {
+   "name": "Goblet of fire",
+   "days": 152
+  },
+  {
+   "name": "Intro to python",
+   "days": 146
+  },
+  {
+   "name": "Cooking 101",
+   "days": 46
+  },
+  {
+   "name": "Dragon reborn",
+   "days": 33
+  },
+  {
+   "name": "Intro to assembly",
+   "days": 22
+  },
+  {
+   "name": "Intro to java",
+   "days": 13
+  },
+  {
+   "name": "Intro to csharp",
+   "days": 5
+  }
+ ],
+ "ratios": [
+  {
+   "name": "Lord of chaos",
+   "percent": 81.15577889447236
+  },
+  {
+   "name": "Intro to c",
+   "percent": 55.26315789473685
+  },
+  {
+   "name": "Eye of the world",
+   "percent": 47.571189279731996
+  },
+  {
+   "name": "Goblet of fire",
+   "percent": 38.19095477386934
+  },
+  {
+   "name": "Cooking 101",
+   "percent": 27.058823529411764
+  },
+  {
+   "name": "Intro to python",
+   "percent": 26.40144665461121
+  },
+  {
+   "name": "Dragon reborn",
+   "percent": 16.582914572864322
+  },
+  {
+   "name": "Intro to assembly",
+   "percent": 11.055276381909549
+  },
+  {
+   "name": "Intro to java",
+   "percent": 6.532663316582915
+  },
+  {
+   "name": "Intro to csharp",
+   "percent": 2.512562814070352
+  }
+ ],
+ "fines": {
+  "0": [],
+  "1": [],
+  "2": [],
+  "50": [
+   {
+    "student": "Piotr",
+    "amount": 5
+   }
+  ],
+  "100": [
+   {
+    "student": "Piotr",
+    "amount": 5
+   }
+  ],
+  "147": [
+   {
+    "student": "Piotr",
+    "amount": 5
+   }
+  ],
+  "148": [
+   {
+    "student": "Kendra",
+    "amount": 10
+   },
+   {
+    "student": "Piotr",
+    "amount": 5
+   }
+  ],
+  "158": [
+   {
+    "student": "Kendra",
+    "amount": 10
+   },
+   {
+    "student": "Piotr",
+    "amount": 5
+   },
+   {
+    "student": "Bob",
+    "amount": 5
+   }
+  ],
+  "159": [
+   {
+    "student": "Kendra",
+    "amount": 10
+   },
+   {
+    "student": "Piotr",
+    "amount": 5
+   },
+   {
+    "student": "Bob",
+    "amount": 5
+   }
+  ],
+  "160": [
+   {
+    "student": "Kendra",
+    "amount": 10
+   },
+   {
+    "student": "Piotr",
+    "amount": 5
+   },
+   {
+    "student": "Bob",
+    "amount": 2
+   }
+  ],
+  "199": [
+   {
+    "student": "Kendra",
+    "amount": 10
+   },
+   {
+    "student": "Piotr",
+    "amount": 5
+   },
+   {
+    "student": "Billy",
+    "amount": 5
+   },
+   {
+    "student": "Bob",
+    "amount": 2
+   }
+  ],
+  "200": [
+   {
+    "student": "Kendra",
+    "amount": 10
+   },
+   {
+    "student": "Piotr",
+    "amount": 5
+   },
+   {
+    "student": "Billy",
+    "amount": 5
+   },
+   {
+    "student": "Bob",
+    "amount": 2
+   }
+  ],
+  "250": [
+   {
+    "student": "Kendra",
+    "amount": 10
+   },
+   {
+    "student": "Piotr",
+    "amount": 5
+   },
+   {
+    "student": "Billy",
+    "amount": 5
+   },
+   {
+    "student": "Bob",
+    "amount": 2
+   }
+  ]
+ },
+ "borrow": [
+  {
+   "student": "Zed",
+   "book": "Dragon reborn",
+   "start": 170,
+   "days": 3,
+   "allowed": false,
+   "message": "You cannot borrow: no copy is available for the requested days"
+  },
+  {
+   "student": "Zed",
+   "book": "Dragon reborn",
+   "start": 199,
+   "days": 3,
+   "allowed": true,
+   "message": "You can borrow"
+  },
+  {
+   "student": "Zed",
+   "book": "Dragon reborn",
+   "start": 160,
+   "days": 3,
+   "allowed": true,
+   "message": "You can borrow"
+  },
+  {
+   "student": "Kendra",
+   "book": "Cooking 101",
+   "start": 150,
+   "days": 3,
+   "allowed": false,
+   "message": "You cannot borrow: the student has a pending fine"
+  },
+  {
+   "student": "Kendra",
+   "book": "Goblet of fire",
+   "start": 130,
+   "days": 3,
+   "allowed": true,
+   "message": "You can borrow"
+  },
+  {
+   "student": "Yonke",
+   "book": "Intro to python",
+   "start": 3,
+   "days": 2,
+   "allowed": false,
+   "message": "You cannot borrow: the student already holds 3 books; no copy is available for the requested days"
+  },
+  {
+   "student": "Yonke",
+   "book": "Goblet of fire",
+   "start": 10,
+   "days": 2,
+   "allowed": false,
+   "message": "You cannot borrow: no copy is available for the requested days"
+  },
+  {
+   "student": "Zed",
+   "book": "Intro to python",
+   "start": 120,
+   "days": 8,
+   "allowed": false,
+   "message": "You cannot borrow: this book can be borrowed for at most 7 days"
+  },
+  {
+   "student": "Zed",
+   "book": "Dragon reborn",
+   "start": 120,
+   "days": 29,
+   "allowed": false,
+   "message": "You cannot borrow: this book can be borrowed for at most 28 days"
+  },
+  {
+   "student": "Zed",
+   "book": "Intro to c",
+   "start": 250,
+   "days": 5,
+   "allowed": true,
+   "message": "You can borrow"
+  },
+  {
+   "student": "Zed",
+   "book": "No such book",
+   "start": 5,
+   "days": 3,
+   "allowed": false,
+   "message": "You cannot borrow: the library does not have 'No such book'"
+  },
+  {
+   "student": "Zed",
+   "book": "Intro to c",
+   "start": 0,
+   "days": 3,
+   "allowed": false,
+   "message": "You cannot borrow: the starting date must be 1 or later and the number of days 0 or more"
+  },
+  {
+   "student": "Zed",
+   "book": "Intro to c",
+   "start": 5,
+   "days": -1,
+   "allowed": false,
+   "message": "You cannot borrow: the starting date must be 1 or later and the number of days 0 or more"
+  },
+  {
+   "student": "Adam",
+   "book": "Intro to python",
+   "start": 1,
+   "days": 0,
+   "allowed": false,
+   "message": "You cannot borrow: no copy is available for the requested days"
+  },
+  {
+   "student": "Bob",
+   "book": "Intro to c",
+   "start": 159,
+   "days": 2,
+   "allowed": false,
+   "message": "You cannot borrow: the student has a pending fine"
+  }
+ ]
+}

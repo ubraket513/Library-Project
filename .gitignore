@@ -1,0 +1,22 @@
+# AI agent / assistant files
+.serena/
+.superpowers/
+docs/superpowers/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.gemini/
+.codex/
+.cursor/
+.cursorrules
+.aider*
+.continue/
+.windsurf/
+.windsurfrules
+.github/copilot-instructions.md
+.mcp.json
+
+# Go build output
+/bin/
